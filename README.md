@@ -4,7 +4,7 @@ Hi, I am Le Min, a student in Singapore Institute of Technology studying Bachelo
 
 
 
-#### Technical Skills
+### Technical Skills
 
 Languages: C, C++, C#, Python, GLSL
 
