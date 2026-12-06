@@ -1,9 +1,26 @@
 .body1 {
+    font-family: 'Copperplate Gothic';
     background-color: antiquewhite;
     color: midnightblue;
 }
 
 .body2 {
+    font-family: 'Copperplate Gothic';
     background-color: powderblue;
     color: midnightblue;
+    text-align: center;
+}
+
+.project-list{
+    display: inline-block;
+    text-align: left;
+}
+
+.middle-align {
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    text-align: center;
 }
